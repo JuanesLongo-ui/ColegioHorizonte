@@ -1,0 +1,29 @@
+.contenedor-nav {
+    display: flex;                     
+    justify-content: space-between;    
+    align-items: center;               
+    padding: var(--espacio-2) 5%;      
+    background-color: var(--primario-700);
+}
+
+.logo {
+    color: var(--fondo);
+    font-family: 'Roboto Mono',monospace;
+    font-weight: 700;
+    font-size: 1.2rem; 
+}
+
+#logo-img {
+    height:15px; 
+    margin-right: 5px;
+}
+
+.menu {
+    display: flex; 
+    gap: var(--espacio-3);
+}
+
+.nav {
+    color: var(--fondo);
+    font-size: 0.9rem;     
+}

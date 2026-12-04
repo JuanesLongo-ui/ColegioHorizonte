@@ -1,0 +1,25 @@
+/* Hero */
+
+.sec-1 {
+    padding: 4rem 5%; 
+    background: 
+        linear-gradient(150deg, var(--primario-900) 5%, var(--secundario)), 
+        var(--primario-900); 
+    color: var(--fondo);
+    text-align: center;
+}
+
+.sec-1 h1 {
+    max-width: 42rem;
+    margin: 0 auto var(--espacio-2);
+}
+
+.sec-1 p {
+    max-width: 36rem;
+    margin: 0 auto;
+    font-size: 0.875rem;
+}
+
+.sec-1 a {
+    margin: var(--espacio-3) var(--espacio-1) 0;
+}
