@@ -1,0 +1,23 @@
+.footer {
+  background-color: var(--primario-900);
+  color: var(--blanco);
+  padding: var(--espacio-3) var(--espacio-2);
+}
+
+.footer-contenido {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  gap: var(--espacio-2);
+}
+
+.footer-bloque h3 {
+  font-size: 1rem;
+  margin-bottom: var(--espacio-1);
+}
+
+.footer-bloque p {
+  font-size: 0.85rem;
+  color: var(--primario-100);
+}

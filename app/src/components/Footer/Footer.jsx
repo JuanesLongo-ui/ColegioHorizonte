@@ -1,13 +1,26 @@
+//import React from 'react'
+
 import "./Footer.css";
 
 const Footer = () => {
   return (
     <footer className="footer">
       <div className="footer-contenido">
-        <p>© 2026 Colegio Horizonte — Todos los derechos reservados</p>
-        <p className="footer-subtexto">
-          Formando líderes con excelencia académica y valores humanos
-        </p>
+        <div className="footer-bloque">
+          <h3>Colegio Horizonte</h3>
+          <p>Calle 5 # 10-20, Popayán, Cauca</p>
+        </div>
+
+        <div className="footer-bloque">
+          <h3>Contacto</h3>
+          <p>Tel: (602) 820 0000</p>
+          <p>info@colegiohorizonte.edu.co</p>
+        </div>
+
+        <div className="footer-bloque">
+          <h3>Horario</h3>
+          <p>Lunes a viernes, 7:00 a.m. a 4:00 p.m.</p>
+        </div>
       </div>
     </footer>
   );

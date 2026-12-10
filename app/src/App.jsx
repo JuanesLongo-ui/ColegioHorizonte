@@ -17,12 +17,12 @@ const App = () => {
           <Navbar/>
 
           <Routes>
-              <Route path="/" element={<Inicio/>}/>
-              <Route path="/inicio/contacto" element={<Contacto/>}/>
-              <Route path="/inicio/admisiones" element={<Admisiones/>}/>
-              <Route path="/inicio/nosotros" element={<Nosotros/>}/>
-              <Route path="/inicio/programas" element={<Programas/>}/>
-           </Routes>       
+            <Route path="/" element={<Inicio />} />
+            <Route path="/nosotros" element={<Nosotros />} />
+            <Route path="/programas" element={<Programas />} />
+            <Route path="/admisiones" element={<Admisiones />} />
+            <Route path="/contacto" element={<Contacto />} />
+        </Routes>      
 
           <Footer/> 
 

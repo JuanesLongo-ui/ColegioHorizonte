@@ -1,59 +1,34 @@
+import { Link } from "react-router-dom";
 import "./Admisiones.css";
 
 const Admisiones = () => {
   return (
     <main className="admisiones">
-      <h1>Proceso de Admisiones</h1>
-
-      <section className="banner-admisiones">
-        <div className="admisiones-texto">
-          <h2>Admisiones 2027</h2>
-          <p>
-            Inscripciones abiertas para todos los niveles educativos. Conoce
-            los pasos para hacer parte de nuestra familia.
-          </p>
-        </div>
-        <div className="admisiones-circulo"></div>
+      <section className="encabezado-pagina">
+        <h1>Admisiones</h1>
+        <p>Proceso sencillo y transparente para nuevos estudiantes del Colegio Horizonte.</p>
       </section>
 
       <section className="pasos-admision">
-        <h2>Pasos para inscribirte</h2>
-        <ol className="lista-pasos">
-          <li>Diligenciar el formulario de solicitud en línea o en secretaría.</li>
-          <li>Presentar documentos de identidad y certificados académicos anteriores.</li>
-          <li>Asistir a la entrevista familiar y valoración académica.</li>
-          <li>Formalizar la matrícula dentro de las fechas establecidas.</li>
-        </ol>
+        <div className="paso">
+          <h2>1. Solicitud e información</h2>
+          <p>Revisa los requisitos del grado y comunícate con secretaría o coordinación.</p>
+        </div>
+
+        <div className="paso">
+          <h2>2. Entrega de documentos</h2>
+          <p>Presenta registro civil o documento de identidad, certificados anteriores y fotos.</p>
+        </div>
+
+        <div className="paso">
+          <h2>3. Entrevista y matrícula</h2>
+          <p>Participa en la entrevista familiar y completa el proceso de matrícula.</p>
+        </div>
       </section>
 
-      <section className="tabla-fechas">
-        <h2>Fechas Importantes</h2>
-        <table>
-          <thead>
-            <tr>
-              <th>Actividad</th>
-              <th>Fecha</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>Apertura de inscripciones</td>
-              <td>1 de agosto de 2026</td>
-            </tr>
-            <tr>
-              <td>Entrevistas y valoraciones</td>
-              <td>15 al 30 de septiembre de 2026</td>
-            </tr>
-            <tr>
-              <td>Publicación de resultados</td>
-              <td>10 de octubre de 2026</td>
-            </tr>
-            <tr>
-              <td>Matrículas ordinarias</td>
-              <td>1 al 20 de noviembre de 2026</td>
-            </tr>
-          </tbody>
-        </table>
+      <section className="accion-admision">
+        <p>¿Tienes dudas sobre cupos o fechas?</p>
+        <Link to="/contacto" className="btn-contacto">Ir a Contacto</Link>
       </section>
     </main>
   );

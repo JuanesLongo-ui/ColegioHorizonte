@@ -1,29 +1,27 @@
-.contenedor-nav {
-    display: flex;                     
-    justify-content: space-between;    
-    align-items: center;               
-    padding: var(--espacio-2) 5%;      
-    background-color: var(--primario-700);
-}
-
-.logo {
-    color: var(--fondo);
-    font-family: 'Roboto Mono',monospace;
-    font-weight: 700;
-    font-size: 1.2rem; 
-}
-
-#logo-img {
-    height:15px; 
-    margin-right: 5px;
+.navbar {
+  background-color: var(--primario-500);
+  padding: 0 var(--espacio-3);
 }
 
 .menu {
-    display: flex; 
-    gap: var(--espacio-3);
+  display: flex;
+  justify-content: center;
+  gap: var(--espacio-1);
 }
 
 .nav {
-    color: var(--fondo);
-    font-size: 0.9rem;     
+  color: var(--blanco);
+  text-decoration: none;
+  padding: var(--espacio-1) var(--espacio-2);
+  font-size: 0.95rem;
+}
+
+.nav:hover {
+  background-color: var(--primario-700);
+}
+
+.nav.active {
+  background-color: var(--primario-900);
+  font-weight: bold;
+  color: var(--acento);
 }

@@ -1,51 +1,71 @@
+import { useState } from "react";
 import "./Contacto.css";
 
 const Contacto = () => {
-  const handleSubmit = (e) => {
+  const [nombre, setNombre] = useState("");
+  const [correo, setCorreo] = useState("");
+  const [mensaje, setMensaje] = useState("");
+  const [enviado, setEnviado] = useState(false);
+
+  const manejarEnvio = (e) => {
     e.preventDefault();
-    alert("Mensaje enviado correctamente");
+    setEnviado(true);
+    setNombre("");
+    setCorreo("");
+    setMensaje("");
   };
 
   return (
     <main className="contacto">
-      <h1>Contáctanos</h1>
-
-      <section className="banner-contacto">
-        <div className="contacto-texto">
-          <h2>Estamos para ayudarte</h2>
-          <p>
-            Resuelve tus inquietudes sobre programas, costos educativos o
-            visitas guiadas a nuestras instalaciones.
-          </p>
-        </div>
-        <div className="contacto-circulo"></div>
+      <section className="encabezado-pagina">
+        <h1>Contacto</h1>
+        <p>Escríbenos para resolver tus inquietudes sobre la institución o el proceso escolar.</p>
       </section>
 
-      <div className="contacto-grid">
-        <form className="formulario-contacto" onSubmit={handleSubmit}>
+      <section className="contenedor-contacto">
+        <div className="info-contacto">
+          <h2>Canales de atención</h2>
+          <p><strong>Dirección:</strong> Calle 5 # 10-20, Popayán, Cauca</p>
+          <p><strong>Teléfono:</strong> (602) 820 0000</p>
+          <p><strong>Correo:</strong> info@colegiohorizonte.edu.co</p>
+          <p><strong>Horario:</strong> Lunes a viernes, 7:00 a.m. a 4:00 p.m.</p>
+        </div>
+
+        <form className="formulario-contacto" onSubmit={manejarEnvio}>
+          <h2>Enviar mensaje</h2>
+
           <label htmlFor="nombre">Nombre completo</label>
-          <input type="text" id="nombre" placeholder="Tu nombre" required />
+          <input
+            id="nombre"
+            type="text"
+            value={nombre}
+            onChange={(e) => setNombre(e.target.value)}
+            required
+          />
 
           <label htmlFor="correo">Correo electrónico</label>
-          <input type="email" id="correo" placeholder="correo@ejemplo.com" required />
-
-          <label htmlFor="asunto">Asunto</label>
-          <input type="text" id="asunto" placeholder="Motivo de consulta" required />
+          <input
+            id="correo"
+            type="email"
+            value={correo}
+            onChange={(e) => setCorreo(e.target.value)}
+            required
+          />
 
           <label htmlFor="mensaje">Mensaje</label>
-          <textarea id="mensaje" rows="4" placeholder="Escribe tu mensaje aquí..." required></textarea>
+          <textarea
+            id="mensaje"
+            rows="4"
+            value={mensaje}
+            onChange={(e) => setMensaje(e.target.value)}
+            required
+          />
 
-          <button type="submit" className="btn-enviar">Enviar</button>
+          <button type="submit" className="btn-enviar">Enviar mensaje</button>
+
+          {enviado && <p className="mensaje-enviado">Mensaje enviado correctamente.</p>}
         </form>
-
-        <aside className="info-contacto">
-          <h3>Información de Contacto</h3>
-          <p><strong>Dirección:</strong> Calle 45 # 12-34, Barrio El Prado</p>
-          <p><strong>Teléfono:</strong> (602) 823 4567 - 310 456 7890</p>
-          <p><strong>Correo:</strong> info@colegiohorizonte.edu.co</p>
-          <p><strong>Horario de atención:</strong> Lunes a viernes, 7:00 a.m. - 4:00 p.m.</p>
-        </aside>
-      </div>
+      </section>
     </main>
   );
 };

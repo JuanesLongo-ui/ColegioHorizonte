@@ -1,28 +1,26 @@
-import { NavLink } from "react-router-dom"
-import "./Navbar.css"
-import logo from "../../assets/img/logo.png"
+//import React from 'react'
+
+import { NavLink } from "react-router-dom";
+import "./Navbar.css";
 
 const Navbar = () => {
   return (
-    <nav>
+    <nav className="navbar">
 
-        <div className="contenedor-nav">
-            <div className="logo">
-                <img src={logo} alt="Logo Colegio Horizonte" />
-            </div >
-
-            <div className="menu">
-                <NavLink to="/inicio" end className="nav">Inicio</NavLink>
-                <NavLink to="/inicio/admisiones" className="nav">Admisiones</NavLink>
-                <NavLink to="/inicio/contacto" className="nav">Contacto</NavLink>
-                <NavLink to="/inicio/nosotros" className="nav">Nosotros</NavLink>
-                <NavLink to="/inicio/programas" className="nav">Programas</NavLink>
-            </div>
-                
+      <div className="contenedor-nav">
+        
+        <div className="menu">
+          <NavLink to="/" end className="nav">Inicio</NavLink>
+          <NavLink to="/nosotros" className="nav">Nosotros</NavLink>
+          <NavLink to="/programas" className="nav">Programas</NavLink>
+          <NavLink to="/admisiones" className="nav">Admisiones</NavLink>
+          <NavLink to="/contacto" className="nav">Contacto</NavLink>
         </div>
-             
-    </nav>
-  )
-}
 
-export default Navbar
+      </div>
+
+    </nav>
+  );
+};
+
+export default Navbar;

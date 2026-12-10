@@ -1,0 +1,67 @@
+.admisiones {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: var(--espacio-3);
+}
+
+.encabezado-pagina {
+  background-color: var(--primario-700);
+  color: var(--blanco);
+  padding: var(--espacio-3);
+  border-radius: 8px;
+  margin-bottom: var(--espacio-3);
+}
+
+.encabezado-pagina h1 {
+  font-size: 1.75rem;
+  margin-bottom: var(--espacio-1);
+}
+
+.encabezado-pagina p {
+  color: var(--primario-100);
+}
+
+.pasos-admision {
+  display: flex;
+  gap: var(--espacio-2);
+  margin-bottom: var(--espacio-3);
+}
+
+.paso {
+  flex: 1;
+  background-color: var(--blanco);
+  border-top: 3px solid var(--acento);
+  padding: var(--espacio-2);
+  border-radius: 6px;
+}
+
+.paso h2 {
+  color: var(--primario-700);
+  font-size: 1.1rem;
+  margin-bottom: var(--espacio-1);
+}
+
+.paso p {
+  color: var(--texto-suave);
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+.accion-admision {
+  background-color: var(--blanco);
+  padding: var(--espacio-2);
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--espacio-2);
+}
+
+.btn-contacto {
+  background-color: var(--acento);
+  color: var(--texto);
+  text-decoration: none;
+  font-weight: bold;
+  padding: var(--espacio-1) var(--espacio-2);
+  border-radius: 4px;
+}

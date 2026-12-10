@@ -26,3 +26,18 @@ body {
     color: var(--texto);
     font-family: system-ui, -apple-system, sans-serif;
 }
+
+html,
+body,
+#root {
+  min-height: 100vh;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}

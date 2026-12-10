@@ -1,23 +1,29 @@
 //import React from 'react'
 
+import { Link } from "react-router-dom";
+import "./Header.css";
+import logo from "../../assets/img/logo.png";
+
 const Header = () => {
   return (
-    <div>
-        <header className="Header">
-            <section class="sec-1">
-                <h1>
-                    Café de altura, cultivado en el Macizo Colombiano 
-                </h1>
-                <p>
-                    Granos seleccionados a mano por familias caficultoras del Cauca.
-                    Tostión artesanal, sabor con notas de panela y frutos rojos 
-                </p>
-                <a href="#" class="btn-productos">Ver productos</a>
-                <a href="#" class="btn2-escribenos">Escríbenos</a> 
-            </section>
-        </header>
-    </div>
-  )
-}
+    <header className="Header">
+      
+      <div className="header-contenido">
 
-export default Header
+        <div className="header-marca">
+          <Link to="/" className="header-logo">
+            <img src={logo} alt="Logo institucional del Colegio Horizonte" />
+          </Link>
+          <div className="header-textos">
+            <h1>Colegio Horizonte</h1>
+            <p>Educamos para transformar el futuro</p>
+          </div>
+        </div>
+        
+      </div>
+
+    </header>
+  );
+};
+
+export default Header;
